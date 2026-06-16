@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic AI Conversation Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+    <div class="hero">
+        <h1>Agentic AI Conversation Simulator</h1>
+        <p>
+            Simulate how an AI agent analyzes goals,
+            creates plans, makes decisions, and completes tasks.
+        </p>
+    </div>
+
+    <div class="card">
+
+        <form id="agentForm">
+
+            <label>Scenario</label>
+            <textarea
+                id="scenario"
+                placeholder="Example: Launch a new e-commerce platform for college students..."
+                required></textarea>
+
+            <button type="submit" id="generateBtn">
+                Generate Simulation
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="output-card">
+
+        <div class="output-header">
+            <h2>Simulation Result</h2>
+        </div>
+
+        <pre id="output">
+Your AI-generated conversation will appear here...
+        </pre>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
