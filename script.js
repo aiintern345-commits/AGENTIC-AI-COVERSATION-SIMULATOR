@@ -9,7 +9,7 @@ document.getElementById("agentForm").addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            "https://n8n-production-eef3a.up.railway.app/webhook-test/5b9a1016-f733-4f87-be73-34c56c047beb",
+            "https://n8n-production-eef3a.up.railway.app/webhook/5b9a1016-f733-4f87-be73-34c56c047beb",
             {
                 method: "POST",
                 headers: {
